@@ -8,3 +8,8 @@ hoorcollege over HTMS CSS en JS.
 https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements
 
 https://www.freecodecamp.org/learn/2022/responsive-web-design/learn-html-by-building-a-cat-photo-app/step-1
+
+
+1. 
+2. 
+3.
